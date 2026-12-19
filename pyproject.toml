@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mandel"
+version = "0.1.0"
+description = "Render the Mandelbrot set in the terminal with ANSI truecolor or ASCII"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Naim" }]
+keywords = ["mandelbrot", "fractal", "terminal", "ascii", "truecolor", "cli"]
+classifiers = [
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Visualization",
+]
+
+[project.scripts]
+mandel = "mandel.cli:main"
+
+[tool.setuptools]
+packages = ["mandel"]
